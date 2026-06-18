@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "budget-lite-harmony",
+  "version": "1.0.0",
+  "description": "HarmonyOS ArkTS 个人预算记账应用原型。",
+  "main": "",
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}

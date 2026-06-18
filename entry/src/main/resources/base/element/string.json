@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "轻账本"
+    },
+    {
+      "name": "module_desc",
+      "value": "个人预算记账入口模块"
+    },
+    {
+      "name": "ability_desc",
+      "value": "个人预算记账能力"
+    }
+  ]
+}
